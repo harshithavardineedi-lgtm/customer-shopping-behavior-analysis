@@ -29,6 +29,7 @@ An end-to-end data analysis project using Python, SQL, and Power BI to analyze c
 
 ## Dashboard
 Interactive Power BI dashboard created to explore customer shopping behavior using Gender, Season, and Category filters.
+![Customer Shopping Behavior Dashboard](dashboard.png)
 
 ## Author
 Harshitha Vardhineedi
